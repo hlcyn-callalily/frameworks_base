@@ -675,7 +675,6 @@ final class WifiDisplayController implements DumpUtils.Dump {
             Slog.i(TAG, "already handle the preexisting p2p connection status");
             return;
         }
-
         mDesiredDevice = device;
         mConnectionRetriesLeft = CONNECT_MAX_RETRIES;
         updateConnection();
@@ -1060,6 +1059,12 @@ final class WifiDisplayController implements DumpUtils.Dump {
             // Disconnect if we lost the network while connecting or connected to a display.
             if (mConnectingDevice != null || mConnectedDevice != null) {
                 disconnect();
+            }
+
+            if (mDesiredDevice != null) {
+                Slog.i(TAG, "Reconnect new device: " + mDesiredDevice.deviceName);
+                updateConnection();
+                return;
             }
 
             // After disconnection for a group, for some reason we have a tendency
