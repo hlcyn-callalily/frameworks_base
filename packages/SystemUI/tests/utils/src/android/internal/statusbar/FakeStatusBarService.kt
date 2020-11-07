@@ -439,6 +439,8 @@ class FakeStatusBarService : IStatusBarService.Stub() {
 
     override fun endMotionCuesSession() {}
 
+    override fun startAssist(args: Bundle) {}
+
     override fun setAgentTask(
         packageName: String,
         request: AgentTaskUpdate?,

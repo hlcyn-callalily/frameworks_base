@@ -256,6 +256,11 @@ interface IStatusBarService
     /** Terminates the started motion cues session */
     void endMotionCuesSession();
 
+    /**
+     * Starts the default assistant app.
+     */
+    void startAssist(in Bundle args);
+
     /** Sets the next agent task state and/or event to show */
     void setAgentTask(String packageName, in AgentTaskUpdate request, in IAgentTaskCallback callback, int userId);
 
