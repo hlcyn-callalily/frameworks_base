@@ -654,6 +654,8 @@ android_library {
         "com_android_server_accessibility_flags_lib",
         "com_android_systemui_flags_lib",
         "com_android_wm_shell_flags_lib",
+        "smartspace-proto-java",
+        "smartspace-proto-lite-java",
         "dagger2",
         "device_state_flags_lib",
         "displaylib",
