@@ -50,6 +50,7 @@ import kotlin.math.min
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.DisposableHandle
+import kotlinx.coroutines.flow.combine
 
 object DeviceEntryIconViewBinder {
     private const val TAG = "DeviceEntryIconViewBinder"
@@ -290,6 +291,7 @@ object DeviceEntryIconViewBinder {
                     if (isLockscreenBlurEnabled()) {
                         bgView.background =
                             bgView.viewRootImpl.createBackgroundBlurDrawable().apply {
+                                setXfermode(null)
                                 setBlurRadius(
                                     bgView.context.resources.getDimensionPixelOffset(
                                         R.dimen.fingerprint_icon_blur_radius
@@ -315,27 +317,32 @@ object DeviceEntryIconViewBinder {
                         }
 
                         launch("$TAG#bgViewModel.blurDrawableAlpha") {
-                            bgViewModel.blurDrawableAlpha.collect { blurDrawableAlpha ->
-                                val needsToRefresh =
-                                    blurDrawableAlpha > 0 && bgView.background?.alpha == 0
-                                bgView.background?.alpha = (255 * blurDrawableAlpha).toInt()
-                                if (needsToRefresh) {
-                                    // Force setting bounds so that BackgroundBlurDrawable to
-                                    // retrieve the view position and triggers its internal
-                                    // position update listener to get the render node bounds
-                                    // to send to SF. Without this, the position update
-                                    // listener stops listening when alpha is set to 0.
-                                    // Without any redraw that involves a position update,
-                                    // (view.invalidate() doesn't work), the internal bounds
-                                    // don't get updated.
-                                    bgView.background?.setBounds(
-                                        0,
-                                        0,
-                                        bgView.width,
-                                        bgView.height,
-                                    )
+                            combine(bgViewModel.blurDrawableAlpha, view.blurAlphaMultiplier) {
+                                    blurDrawableAlpha,
+                                    multiplier ->
+                                    blurDrawableAlpha * multiplier
                                 }
-                            }
+                                .collect { blurDrawableAlpha ->
+                                    val needsToRefresh =
+                                        blurDrawableAlpha > 0 && bgView.background?.alpha == 0
+                                    bgView.background?.alpha = (255 * blurDrawableAlpha).toInt()
+                                    if (needsToRefresh) {
+                                        // Force setting bounds so that BackgroundBlurDrawable to
+                                        // retrieve the view position and triggers its internal
+                                        // position update listener to get the render node bounds
+                                        // to send to SF. Without this, the position update
+                                        // listener stops listening when alpha is set to 0.
+                                        // Without any redraw that involves a position update,
+                                        // (view.invalidate() doesn't work), the internal bounds
+                                        // don't get updated.
+                                        bgView.background?.setBounds(
+                                            0,
+                                            0,
+                                            bgView.width,
+                                            bgView.height,
+                                        )
+                                    }
+                                }
                         }
                     }
                 }
