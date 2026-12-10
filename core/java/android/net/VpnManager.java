@@ -831,6 +831,7 @@ public class VpnManager {
     /**
      * @hide
      */
+    @Hide
     public VpnProfile[] getAllLegacyVpns() {
         try {
             return mService.getAllLegacyVpns();

@@ -503,6 +503,20 @@ DeprecationMismatch: javax.microedition.khronos.egl.EGL10#eglCreatePixmapSurface
     Method javax.microedition.khronos.egl.EGL10.eglCreatePixmapSurface(javax.microedition.khronos.egl.EGLDisplay, javax.microedition.khronos.egl.EGLConfig, Object, int[]): @Deprecated annotation (present) and @deprecated doc tag (not present) do not match
 
 
+EmptyBuilder: android.app.admin.MultiuserManagedDeviceProvisioningParams.Builder:
+    Public API for builder class android.app.admin.MultiuserManagedDeviceProvisioningParams.Builder only contains `build` method. A public constructor on the built class should be provided instead.
+
+
+EqualsAndHashCode: android.os.IncidentManager.PendingReport#equals(Object):
+    Must override both equals and hashCode; missing one in android.os.IncidentManager.PendingReport
+EqualsAndHashCode: android.telephony.CbGeoUtils.Circle#equals(Object):
+    Must override both equals and hashCode; missing one in android.telephony.CbGeoUtils.Circle
+EqualsAndHashCode: android.telephony.CbGeoUtils.LatLng#equals(Object):
+    Must override both equals and hashCode; missing one in android.telephony.CbGeoUtils.LatLng
+EqualsAndHashCode: android.telephony.CbGeoUtils.Polygon#equals(Object):
+    Must override both equals and hashCode; missing one in android.telephony.CbGeoUtils.Polygon
+
+
 GenericException: android.app.prediction.AppPredictor#finalize():
     Methods must not throw generic exceptions (`java.lang.Throwable`)
 GenericException: android.hardware.location.ContextHubClient#finalize():
@@ -589,10 +603,52 @@ ProtectedMember: android.service.notification.NotificationAssistantService#attac
     Protected methods not allowed; must be public: method android.service.notification.NotificationAssistantService.attachBaseContext(android.content.Context)}
 
 
+RequiresPermission: android.accounts.AccountManager#addAccount(String, String, String[], android.os.Bundle, android.app.Activity, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
+    Method 'addAccount' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#addAccountExplicitly(android.accounts.Account, String, android.os.Bundle):
+    Method 'addAccountExplicitly' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#blockingGetAuthToken(android.accounts.Account, String, boolean):
+    Method 'blockingGetAuthToken' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#clearPassword(android.accounts.Account):
+    Method 'clearPassword' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#confirmCredentials(android.accounts.Account, android.os.Bundle, android.app.Activity, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
+    Method 'confirmCredentials' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#editProperties(String, android.app.Activity, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
+    Method 'editProperties' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#getAccountsByType(String):
+    Method 'getAccountsByType' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.accounts.AccountManager#getAccountsByTypeAndFeatures(String, String[], android.accounts.AccountManagerCallback<android.accounts.Account[]>, android.os.Handler):
     Method 'getAccountsByTypeAndFeatures' documentation mentions permissions without declaring @RequiresPermission
+RequiresPermission: android.accounts.AccountManager#getAuthToken(android.accounts.Account, String, android.os.Bundle, android.app.Activity, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
+    Method 'getAuthToken' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#getAuthToken(android.accounts.Account, String, android.os.Bundle, boolean, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
+    Method 'getAuthToken' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#getAuthTokenByFeatures(String, String, String[], android.app.Activity, android.os.Bundle, android.os.Bundle, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
+    Method 'getAuthTokenByFeatures' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#getPassword(android.accounts.Account):
+    Method 'getPassword' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#getUserData(android.accounts.Account, String):
+    Method 'getUserData' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.accounts.AccountManager#hasFeatures(android.accounts.Account, String[], android.accounts.AccountManagerCallback<java.lang.Boolean>, android.os.Handler):
     Method 'hasFeatures' documentation mentions permissions without declaring @RequiresPermission
+RequiresPermission: android.accounts.AccountManager#invalidateAuthToken(String, String):
+    Method 'invalidateAuthToken' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#peekAuthToken(android.accounts.Account, String):
+    Method 'peekAuthToken' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#removeAccount(android.accounts.Account, android.accounts.AccountManagerCallback<java.lang.Boolean>, android.os.Handler):
+    Method 'removeAccount' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#removeAccountExplicitly(android.accounts.Account):
+    Method 'removeAccountExplicitly' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#renameAccount(android.accounts.Account, String, android.accounts.AccountManagerCallback<android.accounts.Account>, android.os.Handler):
+    Method 'renameAccount' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#setAuthToken(android.accounts.Account, String, String):
+    Method 'setAuthToken' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#setPassword(android.accounts.Account, String):
+    Method 'setPassword' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#setUserData(android.accounts.Account, String, String):
+    Method 'setUserData' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.accounts.AccountManager#updateCredentials(android.accounts.Account, String, android.os.Bundle, android.app.Activity, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
+    Method 'updateCredentials' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.app.ActivityManager#addOnUidImportanceListener(android.app.ActivityManager.OnUidImportanceListener, int):
     Method 'addOnUidImportanceListener' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.app.ActivityManager#getHistoricalProcessExitReasons(String, int, int):
@@ -711,6 +767,8 @@ RequiresPermission: android.app.admin.DevicePolicyManager#getLockTaskFeatures(an
     Method 'getLockTaskFeatures' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.app.admin.DevicePolicyManager#getLockTaskPackages(android.content.ComponentName):
     Method 'getLockTaskPackages' documentation mentions permissions already declared by @RequiresPermission
+RequiresPermission: android.app.admin.DevicePolicyManager#getMultiuserManagedDeviceProvisioningState():
+    Method 'getMultiuserManagedDeviceProvisioningState' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.app.admin.DevicePolicyManager#getNearbyAppStreamingPolicy():
     Method 'getNearbyAppStreamingPolicy' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.app.admin.DevicePolicyManager#getNearbyNotificationStreamingPolicy():
@@ -831,6 +889,8 @@ RequiresPermission: android.app.usage.UsageStatsManager#onCarrierPrivilegedAppsC
     Method 'onCarrierPrivilegedAppsChanged' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.app.usage.UsageStatsManager#queryAndAggregateUsageStats(long, long):
     Method 'queryAndAggregateUsageStats' documentation mentions permissions without declaring @RequiresPermission
+RequiresPermission: android.app.usage.UsageStatsManager#queryAppUsageDuration(android.app.usage.AppUsageDurationQuery):
+    Method 'queryAppUsageDuration' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.app.usage.UsageStatsManager#queryConfigurations(int, long, long):
     Method 'queryConfigurations' documentation mentions permissions without declaring @RequiresPermission
 RequiresPermission: android.app.usage.UsageStatsManager#queryEventStats(int, long, long):
@@ -859,10 +919,20 @@ RequiresPermission: android.appwidget.AppWidgetManager#bindAppWidgetIdIfAllowed(
     Method 'bindAppWidgetIdIfAllowed' documentation mentions permissions without declaring @RequiresPermission
 RequiresPermission: android.companion.CompanionDeviceManager#isDeviceAssociatedForWifiConnection(String, android.net.MacAddress, android.os.UserHandle):
     Method 'isDeviceAssociatedForWifiConnection' documentation mentions permissions already declared by @RequiresPermission
+RequiresPermission: android.companion.CompanionDeviceManager#requestAction(android.companion.ActionRequest, String, int[]):
+    Method 'requestAction' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.companion.CompanionDeviceManager#setOnActionResultListener(int[], String, java.util.concurrent.Executor, java.util.function.BiConsumer<java.lang.Integer,android.companion.ActionResult>):
+    Method 'setOnActionResultListener' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.companion.CompanionDeviceManager#startObservingDevicePresence(String):
     Method 'startObservingDevicePresence' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.companion.CompanionDeviceManager#stopObservingDevicePresence(String):
     Method 'stopObservingDevicePresence' documentation mentions permissions already declared by @RequiresPermission
+RequiresPermission: android.companion.datatransfer.continuity.TaskContinuityManager#registerHandoffFeatureStateListener(java.util.concurrent.Executor, android.companion.datatransfer.continuity.TaskContinuityManager.HandoffFeatureStateListener):
+    Method 'registerHandoffFeatureStateListener' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.companion.datatransfer.continuity.TaskContinuityManager#requestHandoff(int, int, java.util.concurrent.Executor, android.companion.datatransfer.continuity.TaskContinuityManager.HandoffRequestCallback):
+    Method 'requestHandoff' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.companion.datatransfer.continuity.TaskContinuityManager#unregisterHandoffFeatureStateListener(android.companion.datatransfer.continuity.TaskContinuityManager.HandoffFeatureStateListener):
+    Method 'unregisterHandoffFeatureStateListener' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.companion.virtual.VirtualDeviceManager#createVirtualDevice(int, android.companion.virtual.VirtualDeviceParams):
     Method 'createVirtualDevice' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.companion.virtual.VirtualDeviceParams.Builder#setLockState(int):
@@ -993,6 +1063,8 @@ RequiresPermission: android.hardware.hdmi.HdmiControlManager#getHdmiCecVersion()
     Method 'getHdmiCecVersion' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.hardware.hdmi.HdmiControlManager#setHdmiCecVersion(int):
     Method 'setHdmiCecVersion' documentation mentions permissions already declared by @RequiresPermission
+RequiresPermission: android.hardware.hid.HidManager#getDevices():
+    Method 'getDevices' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.hardware.location.GeofenceHardware#addGeofence(int, int, android.hardware.location.GeofenceHardwareRequest, android.hardware.location.GeofenceHardwareCallback):
     Method 'addGeofence' documentation mentions permissions without declaring @RequiresPermission
 RequiresPermission: android.hardware.location.GeofenceHardware#getMonitoringTypes():
@@ -1425,6 +1497,8 @@ RequiresPermission: android.telephony.TelephonyManager#getSystemSelectionChannel
     Method 'getSystemSelectionChannels' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.telephony.TelephonyManager#getTelephonyHistograms():
     Method 'getTelephonyHistograms' documentation mentions permissions already declared by @RequiresPermission
+RequiresPermission: android.telephony.TelephonyManager#getUiccCardsInfo():
+    Method 'getUiccCardsInfo' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.telephony.TelephonyManager#getVisualVoicemailPackageName():
     Method 'getVisualVoicemailPackageName' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.telephony.TelephonyManager#getVoiceActivationState():
@@ -1565,6 +1639,10 @@ RequiresPermission: android.telephony.TelephonyManager#setSimPowerStateForSlot(i
     Method 'setSimPowerStateForSlot' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.telephony.TelephonyManager#setSimPowerStateForSlot(int, int, java.util.concurrent.Executor, java.util.function.Consumer<java.lang.Integer>):
     Method 'setSimPowerStateForSlot' documentation mentions permissions already declared by @RequiresPermission
+RequiresPermission: android.telephony.TelephonyManager#setSystemSelectionChannels(java.util.List<android.telephony.RadioAccessSpecifier>):
+    Method 'setSystemSelectionChannels' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
+RequiresPermission: android.telephony.TelephonyManager#setSystemSelectionChannels(java.util.List<android.telephony.RadioAccessSpecifier>, java.util.concurrent.Executor, java.util.function.Consumer<java.lang.Boolean>):
+    Method 'setSystemSelectionChannels' documentation duplicates auto-generated documentation by @RequiresPermission. If the permissions are only required under certain circumstances use conditional=true to suppress the auto-documentation
 RequiresPermission: android.telephony.TelephonyManager#setVoiceActivationState(int):
     Method 'setVoiceActivationState' documentation mentions permissions already declared by @RequiresPermission
 RequiresPermission: android.telephony.TelephonyManager#setVoicemailRingtoneUri(android.telecom.PhoneAccountHandle, android.net.Uri):
@@ -1917,6 +1995,38 @@ Todo: android.telephony.TelephonyManager#getCurrentPhoneType():
     Documentation mentions 'TODO'
 
 
+UnexportedFlaggedApi: android.Manifest.permission#INJECT_GESTURE_INTENTS:
+    @FlaggedApi flag android.view.flags.enable_gesture_intent is not exported
+UnexportedFlaggedApi: android.credentials.selection.AuthenticationEntry:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.CancelSelectionRequest:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.CreateCredentialProviderInfo:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.CreateCredentialProviderInfo.Builder:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.DisabledProviderInfo:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.Entry:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.FailureResult:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.GetCredentialProviderInfo:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.GetCredentialProviderInfo.Builder:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.IntentHelper:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.ProviderPendingIntentResponse:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.RequestInfo:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.RequestToken:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+UnexportedFlaggedApi: android.credentials.selection.UserSelectionResult:
+    @FlaggedApi flag android.credentials.flags.configurable_selector_ui_enabled is not exported
+
+
 UnflaggedApi: android.Manifest.permission#ACCESS_SMARTSPACE:
     New API must be flagged with @FlaggedApi: field android.Manifest.permission.ACCESS_SMARTSPACE
 UnflaggedApi: android.Manifest.permission#ALWAYS_UPDATE_WALLPAPER:
@@ -1987,6 +2097,8 @@ UnflaggedApi: android.nfc.cardemulation.NfcFServiceInfo#PARCELABLE_WRITE_RETURN_
     New API must be flagged with @FlaggedApi: field android.nfc.cardemulation.NfcFServiceInfo.PARCELABLE_WRITE_RETURN_VALUE
 UnflaggedApi: android.os.BugreportParams#BUGREPORT_MODE_ONBOARDING:
     New API must be flagged with @FlaggedApi: field android.os.BugreportParams.BUGREPORT_MODE_ONBOARDING
+UnflaggedApi: android.os.UpdateEngine#setPerformanceMode(boolean):
+    New API must be flagged with @FlaggedApi: method android.os.UpdateEngine.setPerformanceMode(boolean)
 UnflaggedApi: android.provider.Settings#ACTION_APP_PERMISSIONS_SETTINGS:
     New API must be flagged with @FlaggedApi: field android.provider.Settings.ACTION_APP_PERMISSIONS_SETTINGS
 UnflaggedApi: android.provider.Settings.System#putString(android.content.ContentResolver, String, String, boolean, boolean):
@@ -2345,177 +2457,329 @@ UnflaggedApi: android.telephony.satellite.SatelliteTransmissionUpdateCallback#on
     New API must be flagged with @FlaggedApi: method android.telephony.satellite.SatelliteTransmissionUpdateCallback.onSatellitePositionChanged(android.telephony.satellite.PointingInfo)
 UnflaggedApi: android.telephony.satellite.SatelliteTransmissionUpdateCallback#onSendDatagramStateChanged(int, int, int):
     New API must be flagged with @FlaggedApi: method android.telephony.satellite.SatelliteTransmissionUpdateCallback.onSendDatagramStateChanged(int,int,int)
-
-
-UserHandle: android.telecom.TelecomManager#isInSelfManagedCall(String, android.os.UserHandle):
-    When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added
-UnflaggedApi: android.webkit.WebViewProvider#getVisibleTitleHeight():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getVisibleTitleHeight()
-UnflaggedApi: android.webkit.WebViewProvider#getCertificate():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getCertificate()
-UnflaggedApi: android.webkit.WebViewProvider#setCertificate(android.net.http.SslCertificate):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setCertificate(android.net.http.SslCertificate)
-UnflaggedApi: android.webkit.WebViewProvider#savePassword(String, String, String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.savePassword(String,String,String)
-UnflaggedApi: android.webkit.WebViewProvider#setHttpAuthUsernamePassword(String, String, String, String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setHttpAuthUsernamePassword(String,String,String,String)
-UnflaggedApi: android.webkit.WebViewProvider#getHttpAuthUsernamePassword(String, String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getHttpAuthUsernamePassword(String,String)
-UnflaggedApi: android.webkit.WebViewProvider#destroy():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.destroy()
-UnflaggedApi: android.webkit.WebViewProvider#setNetworkAvailable(boolean):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setNetworkAvailable(boolean)
-UnflaggedApi: android.webkit.WebViewProvider#saveState(android.os.Bundle):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.saveState(android.os.Bundle)
-UnflaggedApi: android.webkit.WebViewProvider#savePicture(android.os.Bundle, java.io.File):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.savePicture(android.os.Bundle,java.io.File)
-UnflaggedApi: android.webkit.WebViewProvider#restorePicture(android.os.Bundle, java.io.File):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.restorePicture(android.os.Bundle,java.io.File)
-UnflaggedApi: android.webkit.WebViewProvider#restoreState(android.os.Bundle):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.restoreState(android.os.Bundle)
-UnflaggedApi: android.webkit.WebViewProvider#loadUrl(String, java.util.Map<java.lang.String, java.lang.String>):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadUrl(String,java.util.Map<java.lang.String,java.lang.String>)
-UnflaggedApi: android.webkit.WebViewProvider#loadUrl(String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadUrl(String)
-UnflaggedApi: android.webkit.WebViewProvider#postUrl(String, byte[]):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.postUrl(String,byte[])
-UnflaggedApi: android.webkit.WebViewProvider#loadData(String, String, String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadData(String,String,String)
-UnflaggedApi: android.webkit.WebViewProvider#loadDataWithBaseURL(String, String, String, String, String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadDataWithBaseURL(String,String,String,String,String)
-UnflaggedApi: android.webkit.WebViewProvider#evaluateJavaScript(String, android.webkit.ValueCallback<java.lang.String>):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.evaluateJavaScript(String,android.webkit.ValueCallback<java.lang.String>)
-UnflaggedApi: android.webkit.WebViewProvider#saveWebArchive(String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.saveWebArchive(String)
-UnflaggedApi: android.webkit.WebViewProvider#saveWebArchive(String, boolean, android.webkit.ValueCallback<java.lang.String>):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.saveWebArchive(String,boolean,android.webkit.ValueCallback<java.lang.String>)
-UnflaggedApi: android.webkit.WebViewProvider#stopLoading():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.stopLoading()
-UnflaggedApi: android.webkit.WebViewProvider#reload():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.reload()
+UnflaggedApi: android.webkit.WebViewProvider#addJavascriptInterface(Object, String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.addJavascriptInterface(Object,String)
 UnflaggedApi: android.webkit.WebViewProvider#canGoBack():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canGoBack()
-UnflaggedApi: android.webkit.WebViewProvider#goBack():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.goBack()
-UnflaggedApi: android.webkit.WebViewProvider#canGoForward():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canGoForward()
-UnflaggedApi: android.webkit.WebViewProvider#goForward():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.goForward()
 UnflaggedApi: android.webkit.WebViewProvider#canGoBackOrForward(int):
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canGoBackOrForward(int)
-UnflaggedApi: android.webkit.WebViewProvider#goBackOrForward(int):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.goBackOrForward(int)
-UnflaggedApi: android.webkit.WebViewProvider#isPrivateBrowsingEnabled():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.isPrivateBrowsingEnabled()
-UnflaggedApi: android.webkit.WebViewProvider#pageUp(boolean):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.pageUp(boolean)
-UnflaggedApi: android.webkit.WebViewProvider#pageDown(boolean):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.pageDown(boolean)
-UnflaggedApi: android.webkit.WebViewProvider#insertVisualStateCallback(long, android.webkit.WebView.VisualStateCallback):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.insertVisualStateCallback(long,android.webkit.WebView.VisualStateCallback)
-UnflaggedApi: android.webkit.WebViewProvider#clearView():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearView()
+UnflaggedApi: android.webkit.WebViewProvider#canGoForward():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canGoForward()
+UnflaggedApi: android.webkit.WebViewProvider#canZoomIn():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canZoomIn()
+UnflaggedApi: android.webkit.WebViewProvider#canZoomOut():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canZoomOut()
 UnflaggedApi: android.webkit.WebViewProvider#capturePicture():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.capturePicture()
-UnflaggedApi: android.webkit.WebViewProvider#createPrintDocumentAdapter(String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.createPrintDocumentAdapter(String)
-UnflaggedApi: android.webkit.WebViewProvider#getScale():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getScale()
-UnflaggedApi: android.webkit.WebViewProvider#setInitialScale(int):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setInitialScale(int)
-UnflaggedApi: android.webkit.WebViewProvider#invokeZoomPicker():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.invokeZoomPicker()
-UnflaggedApi: android.webkit.WebViewProvider#getHitTestResult():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getHitTestResult()
-UnflaggedApi: android.webkit.WebViewProvider#requestFocusNodeHref(android.os.Message):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.requestFocusNodeHref(android.os.Message)
-UnflaggedApi: android.webkit.WebViewProvider#requestImageRef(android.os.Message):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.requestImageRef(android.os.Message)
-UnflaggedApi: android.webkit.WebViewProvider#getUrl():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getUrl()
-UnflaggedApi: android.webkit.WebViewProvider#getOriginalUrl():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getOriginalUrl()
-UnflaggedApi: android.webkit.WebViewProvider#getTitle():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getTitle()
-UnflaggedApi: android.webkit.WebViewProvider#getFavicon():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getFavicon()
-UnflaggedApi: android.webkit.WebViewProvider#getProgress():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getProgress()
-UnflaggedApi: android.webkit.WebViewProvider#getContentHeight():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getContentHeight()
-UnflaggedApi: android.webkit.WebViewProvider#pauseTimers():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.pauseTimers()
-UnflaggedApi: android.webkit.WebViewProvider#resumeTimers():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.resumeTimers()
-UnflaggedApi: android.webkit.WebViewProvider#onPause():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.onPause()
-UnflaggedApi: android.webkit.WebViewProvider#onResume():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.onResume()
-UnflaggedApi: android.webkit.WebViewProvider#freeMemory():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.freeMemory()
 UnflaggedApi: android.webkit.WebViewProvider#clearCache(boolean):
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearCache(boolean)
 UnflaggedApi: android.webkit.WebViewProvider#clearFormData():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearFormData()
 UnflaggedApi: android.webkit.WebViewProvider#clearHistory():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearHistory()
+UnflaggedApi: android.webkit.WebViewProvider#clearMatches():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearMatches()
 UnflaggedApi: android.webkit.WebViewProvider#clearSslPreferences():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearSslPreferences()
+UnflaggedApi: android.webkit.WebViewProvider#clearView():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearView()
 UnflaggedApi: android.webkit.WebViewProvider#copyBackForwardList():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.copyBackForwardList()
-UnflaggedApi: android.webkit.WebViewProvider#setFindListener(android.webkit.WebView.FindListener):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setFindListener(android.webkit.WebView.FindListener)
-UnflaggedApi: android.webkit.WebViewProvider#findNext(boolean):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.findNext(boolean)
+UnflaggedApi: android.webkit.WebViewProvider#createPrintDocumentAdapter(String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.createPrintDocumentAdapter(String)
+UnflaggedApi: android.webkit.WebViewProvider#createWebMessageChannel():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.createWebMessageChannel()
+UnflaggedApi: android.webkit.WebViewProvider#destroy():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.destroy()
+UnflaggedApi: android.webkit.WebViewProvider#documentHasImages(android.os.Message):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.documentHasImages(android.os.Message)
+UnflaggedApi: android.webkit.WebViewProvider#evaluateJavaScript(String, android.webkit.ValueCallback<java.lang.String>):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.evaluateJavaScript(String,android.webkit.ValueCallback<java.lang.String>)
 UnflaggedApi: android.webkit.WebViewProvider#findAll(String):
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.findAll(String)
 UnflaggedApi: android.webkit.WebViewProvider#findAllAsync(String):
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.findAllAsync(String)
-UnflaggedApi: android.webkit.WebViewProvider#showFindDialog(String, boolean):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.showFindDialog(String,boolean)
-UnflaggedApi: android.webkit.WebViewProvider#clearMatches():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.clearMatches()
-UnflaggedApi: android.webkit.WebViewProvider#documentHasImages(android.os.Message):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.documentHasImages(android.os.Message)
-UnflaggedApi: android.webkit.WebViewProvider#setWebViewClient(android.webkit.WebViewClient):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setWebViewClient(android.webkit.WebViewClient)
+UnflaggedApi: android.webkit.WebViewProvider#findNext(boolean):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.findNext(boolean)
+UnflaggedApi: android.webkit.WebViewProvider#flingScroll(int, int):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.flingScroll(int,int)
+UnflaggedApi: android.webkit.WebViewProvider#freeMemory():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.freeMemory()
+UnflaggedApi: android.webkit.WebViewProvider#getCertificate():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getCertificate()
+UnflaggedApi: android.webkit.WebViewProvider#getContentHeight():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getContentHeight()
+UnflaggedApi: android.webkit.WebViewProvider#getFavicon():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getFavicon()
+UnflaggedApi: android.webkit.WebViewProvider#getHitTestResult():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getHitTestResult()
+UnflaggedApi: android.webkit.WebViewProvider#getHttpAuthUsernamePassword(String, String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getHttpAuthUsernamePassword(String,String)
+UnflaggedApi: android.webkit.WebViewProvider#getOriginalUrl():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getOriginalUrl()
+UnflaggedApi: android.webkit.WebViewProvider#getProgress():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getProgress()
+UnflaggedApi: android.webkit.WebViewProvider#getScale():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getScale()
+UnflaggedApi: android.webkit.WebViewProvider#getSettings():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getSettings()
+UnflaggedApi: android.webkit.WebViewProvider#getTitle():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getTitle()
+UnflaggedApi: android.webkit.WebViewProvider#getUrl():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getUrl()
+UnflaggedApi: android.webkit.WebViewProvider#getVisibleTitleHeight():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getVisibleTitleHeight()
+UnflaggedApi: android.webkit.WebViewProvider#getWebChromeClient():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getWebChromeClient()
 UnflaggedApi: android.webkit.WebViewProvider#getWebViewClient():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getWebViewClient()
 UnflaggedApi: android.webkit.WebViewProvider#getWebViewRenderProcess():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getWebViewRenderProcess()
-UnflaggedApi: android.webkit.WebViewProvider#setWebViewRenderProcessClient(java.util.concurrent.Executor, android.webkit.WebViewRenderProcessClient):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setWebViewRenderProcessClient(java.util.concurrent.Executor,android.webkit.WebViewRenderProcessClient)
-UnflaggedApi: android.webkit.WebViewProvider#setDownloadListener(android.webkit.DownloadListener):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setDownloadListener(android.webkit.DownloadListener)
-UnflaggedApi: android.webkit.WebViewProvider#setWebChromeClient(android.webkit.WebChromeClient):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setWebChromeClient(android.webkit.WebChromeClient)
-UnflaggedApi: android.webkit.WebViewProvider#getWebChromeClient():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getWebChromeClient()
-UnflaggedApi: android.webkit.WebViewProvider#setPictureListener(android.webkit.WebView.PictureListener):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setPictureListener(android.webkit.WebView.PictureListener)
-UnflaggedApi: android.webkit.WebViewProvider#addJavascriptInterface(Object, String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.addJavascriptInterface(Object,String)
-UnflaggedApi: android.webkit.WebViewProvider#removeJavascriptInterface(String):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.removeJavascriptInterface(String)
-UnflaggedApi: android.webkit.WebViewProvider#createWebMessageChannel():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.createWebMessageChannel()
-UnflaggedApi: android.webkit.WebViewProvider#postMessageToMainFrame(android.webkit.WebMessage, android.net.Uri):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.postMessageToMainFrame(android.webkit.WebMessage,android.net.Uri)
-UnflaggedApi: android.webkit.WebViewProvider#getSettings():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getSettings()
-UnflaggedApi: android.webkit.WebViewProvider#setMapTrackballToArrowKeys(boolean):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setMapTrackballToArrowKeys(boolean)
-UnflaggedApi: android.webkit.WebViewProvider#flingScroll(int, int):
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.flingScroll(int,int)
 UnflaggedApi: android.webkit.WebViewProvider#getZoomControls():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.getZoomControls()
-UnflaggedApi: android.webkit.WebViewProvider#canZoomIn():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canZoomIn()
-UnflaggedApi: android.webkit.WebViewProvider#canZoomOut():
-    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.canZoomOut()
+UnflaggedApi: android.webkit.WebViewProvider#goBack():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.goBack()
+UnflaggedApi: android.webkit.WebViewProvider#goBackOrForward(int):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.goBackOrForward(int)
+UnflaggedApi: android.webkit.WebViewProvider#goForward():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.goForward()
+UnflaggedApi: android.webkit.WebViewProvider#insertVisualStateCallback(long, android.webkit.WebView.VisualStateCallback):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.insertVisualStateCallback(long,android.webkit.WebView.VisualStateCallback)
+UnflaggedApi: android.webkit.WebViewProvider#invokeZoomPicker():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.invokeZoomPicker()
+UnflaggedApi: android.webkit.WebViewProvider#isPrivateBrowsingEnabled():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.isPrivateBrowsingEnabled()
+UnflaggedApi: android.webkit.WebViewProvider#loadData(String, String, String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadData(String,String,String)
+UnflaggedApi: android.webkit.WebViewProvider#loadDataWithBaseURL(String, String, String, String, String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadDataWithBaseURL(String,String,String,String,String)
+UnflaggedApi: android.webkit.WebViewProvider#loadUrl(String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadUrl(String)
+UnflaggedApi: android.webkit.WebViewProvider#loadUrl(String, java.util.Map<java.lang.String, java.lang.String>):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.loadUrl(String,java.util.Map<java.lang.String,java.lang.String>)
+UnflaggedApi: android.webkit.WebViewProvider#onPause():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.onPause()
+UnflaggedApi: android.webkit.WebViewProvider#onResume():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.onResume()
+UnflaggedApi: android.webkit.WebViewProvider#pageDown(boolean):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.pageDown(boolean)
+UnflaggedApi: android.webkit.WebViewProvider#pageUp(boolean):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.pageUp(boolean)
+UnflaggedApi: android.webkit.WebViewProvider#pauseTimers():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.pauseTimers()
+UnflaggedApi: android.webkit.WebViewProvider#postMessageToMainFrame(android.webkit.WebMessage, android.net.Uri):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.postMessageToMainFrame(android.webkit.WebMessage,android.net.Uri)
+UnflaggedApi: android.webkit.WebViewProvider#postUrl(String, byte[]):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.postUrl(String,byte[])
+UnflaggedApi: android.webkit.WebViewProvider#reload():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.reload()
+UnflaggedApi: android.webkit.WebViewProvider#removeJavascriptInterface(String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.removeJavascriptInterface(String)
+UnflaggedApi: android.webkit.WebViewProvider#requestFocusNodeHref(android.os.Message):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.requestFocusNodeHref(android.os.Message)
+UnflaggedApi: android.webkit.WebViewProvider#requestImageRef(android.os.Message):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.requestImageRef(android.os.Message)
+UnflaggedApi: android.webkit.WebViewProvider#restorePicture(android.os.Bundle, java.io.File):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.restorePicture(android.os.Bundle,java.io.File)
+UnflaggedApi: android.webkit.WebViewProvider#restoreState(android.os.Bundle):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.restoreState(android.os.Bundle)
+UnflaggedApi: android.webkit.WebViewProvider#resumeTimers():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.resumeTimers()
+UnflaggedApi: android.webkit.WebViewProvider#savePassword(String, String, String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.savePassword(String,String,String)
+UnflaggedApi: android.webkit.WebViewProvider#savePicture(android.os.Bundle, java.io.File):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.savePicture(android.os.Bundle,java.io.File)
+UnflaggedApi: android.webkit.WebViewProvider#saveState(android.os.Bundle):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.saveState(android.os.Bundle)
+UnflaggedApi: android.webkit.WebViewProvider#saveWebArchive(String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.saveWebArchive(String)
+UnflaggedApi: android.webkit.WebViewProvider#saveWebArchive(String, boolean, android.webkit.ValueCallback<java.lang.String>):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.saveWebArchive(String,boolean,android.webkit.ValueCallback<java.lang.String>)
+UnflaggedApi: android.webkit.WebViewProvider#setCertificate(android.net.http.SslCertificate):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setCertificate(android.net.http.SslCertificate)
+UnflaggedApi: android.webkit.WebViewProvider#setDownloadListener(android.webkit.DownloadListener):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setDownloadListener(android.webkit.DownloadListener)
+UnflaggedApi: android.webkit.WebViewProvider#setFindListener(android.webkit.WebView.FindListener):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setFindListener(android.webkit.WebView.FindListener)
+UnflaggedApi: android.webkit.WebViewProvider#setHttpAuthUsernamePassword(String, String, String, String):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setHttpAuthUsernamePassword(String,String,String,String)
+UnflaggedApi: android.webkit.WebViewProvider#setInitialScale(int):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setInitialScale(int)
+UnflaggedApi: android.webkit.WebViewProvider#setMapTrackballToArrowKeys(boolean):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setMapTrackballToArrowKeys(boolean)
+UnflaggedApi: android.webkit.WebViewProvider#setNetworkAvailable(boolean):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setNetworkAvailable(boolean)
+UnflaggedApi: android.webkit.WebViewProvider#setPictureListener(android.webkit.WebView.PictureListener):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setPictureListener(android.webkit.WebView.PictureListener)
+UnflaggedApi: android.webkit.WebViewProvider#setWebChromeClient(android.webkit.WebChromeClient):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setWebChromeClient(android.webkit.WebChromeClient)
+UnflaggedApi: android.webkit.WebViewProvider#setWebViewClient(android.webkit.WebViewClient):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setWebViewClient(android.webkit.WebViewClient)
+UnflaggedApi: android.webkit.WebViewProvider#setWebViewRenderProcessClient(java.util.concurrent.Executor, android.webkit.WebViewRenderProcessClient):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.setWebViewRenderProcessClient(java.util.concurrent.Executor,android.webkit.WebViewRenderProcessClient)
+UnflaggedApi: android.webkit.WebViewProvider#showFindDialog(String, boolean):
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.showFindDialog(String,boolean)
+UnflaggedApi: android.webkit.WebViewProvider#stopLoading():
+    Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.stopLoading()
 UnflaggedApi: android.webkit.WebViewProvider#zoomBy(float):
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.zoomBy(float)
 UnflaggedApi: android.webkit.WebViewProvider#zoomIn():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.zoomIn()
 UnflaggedApi: android.webkit.WebViewProvider#zoomOut():
     Changes to modifiers, from 'public' to '@androidx.annotation.UiThread public' must be flagged with @FlaggedApi: method android.webkit.WebViewProvider.zoomOut()
+
+
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/accessibilityservice/TouchInteractionController.java:
+    Could not resolve a class called 'AccessibilityNodeInfo.AccessibilityAction' as could not find a package or class called 'AccessibilityNodeInfo' in 'method android.accessibilityservice.TouchInteractionController.performClick()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/Activity.java:
+    Could not resolve a class called 'androidx.fragment.app.Fragment' as could not find a package or class called 'fragment' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/BackgroundInstallControlManager.java:
+    Could not resolve a class called 'PackageInfoFlags' in 'method android.app.BackgroundInstallControlManager.getBackgroundInstalledPackages(long)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/BroadcastOptions.java:
+    Could not resolve a class called 'Context' in 'method android.app.BroadcastOptions.setRequireNoneOfPermissions(String[])'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/Fragment.java:
+    Could not resolve a class called 'androidx.fragment.app.Fragment' as could not find a package or class called 'fragment' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/FragmentManagerNonConfig.java:
+    Could not resolve a class called 'Parcelable' in 'class android.app.FragmentManagerNonConfig'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/HandoffActivityData.java:
+    Could not resolve a class called 'Intent' in 'method android.app.HandoffActivityData.getExtras()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/HandoffActivityParams.java:
+    Could not resolve a class called 'URL' in 'method android.app.HandoffActivityParams.Builder.setAllowHandoffWithoutPackageInstalled(boolean)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/UiModeManager.java:
+    Could not resolve a class called 'androidx.appcompat.app.AppCompatDelegate' as could not find a package or class called 'appcompat' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/VrManager.java:
+    Could not resolve a class called 'DisplayManager' in 'method android.app.VrManager.getVr2dDisplayId()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/backup/BackupDataInput.java:
+    Could not resolve a class called 'ParcelFileDescriptor' in 'class android.app.backup.BackupDataInput'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/backup/BackupManager.java:
+    Could not resolve a class called 'ParcelFileDescriptor' in 'method android.app.backup.BackupManager.scheduleDelayedRestore(android.app.backup.DelayedRestoreRequest)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/personalcontext/hint/AutofillInlineRequestHint.java:
+    Could not resolve a class called 'AugmentedAutofillService' in 'class android.app.personalcontext.hint.AutofillInlineRequestHint'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/personalcontext/hint/InsightReferenceHint.java:
+    Could not resolve a class called 'ActionableInsight' in 'class android.app.personalcontext.hint.InsightReferenceHint'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/app/slice/SliceMetrics.java:
+    Could not resolve a class called 'androidx.slice.widget.EventInfo' as could not find a package or class called 'slice' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/companion/datatransfer/continuity/RemoteTask.java:
+    Could not resolve a class called 'ActivityTaskManager.RunningTaskInfo' as could not find a package or class called 'ActivityTaskManager' in 'method android.companion.datatransfer.continuity.RemoteTask.getIcon()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/content/pm/InstantAppResolveInfo.java:
+    Could not resolve a class called 'InstantAppResolverService.InstantAppResolutionCallback' as could not find a package or class called 'InstantAppResolverService' in 'class android.content.pm.InstantAppResolveInfo'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/content/pm/PackageInstaller.java:
+    Could not resolve a class called 'RollbackManagerServiceImpl' in 'method android.content.pm.PackageInstaller.SessionParams.setRollbackLifetimeMillis(long)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/content/pm/ShortcutManager.java:
+    Could not resolve a class called 'ShortcutInfoCompat' in 'method android.content.pm.ShortcutManager.requestPinShortcut(android.content.pm.ShortcutInfo,android.content.IntentSender)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/credentials/selection/ProviderPendingIntentResponse.java:
+    Could not resolve a class called 'ResultHelper' in 'constructor android.credentials.selection.ProviderPendingIntentResponse(int,android.content.Intent)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/hardware/camera2/CameraConstrainedHighSpeedCaptureSession.java:
+    Could not resolve a class called 'SessionConfiguration' in 'class android.hardware.camera2.CameraConstrainedHighSpeedCaptureSession'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/hardware/contexthub/DataFlowSink.java:
+    Could not resolve a class called 'DataFlowCallback.SinkEventData' as could not find a class called 'SinkEventData' in 'class android.hardware.contexthub.DataFlowCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/hardware/hdmi/HdmiClient.java:
+    Could not resolve a class called 'HdmiControlShellCommand' in 'method android.hardware.hdmi.HdmiClient.OnDeviceSelectedListener.onDeviceSelected(int,int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/hardware/usb/UsbManager.java:
+    Could not resolve a class called 'GadgetFunction' in 'field android.hardware.usb.UsbManager.FUNCTION_UVC'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/net/util/SocketUtils.java:
+    Could not resolve a class called 'IoBridge' in 'method android.net.util.SocketUtils.closeSocket(java.io.FileDescriptor)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/os/Parcel.java:
+    Could not resolve a class called 'T' in 'class android.os.Parcel'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/os/UserManager.java:
+    Could not resolve a class called 'OemLockManager' in 'field android.os.UserManager.DISALLOW_OEM_UNLOCK'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/provider/CallLog.java:
+    Could not resolve a class called 'com.android.server.telecom.Call' as could not find a class called 'Call' in 'package com.android.server.telecom'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/provider/ContactsContract.java:
+    Could not resolve a class called 'ClipData' in 'field android.provider.ContactsContract.Intents.ACTION_VOICE_SEND_MESSAGE_TO_CONTACTS'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/provider/DocumentsProvider.java:
+    Could not resolve a class called 'OnCloseListener' in 'method android.provider.DocumentsProvider.openDocument(String,String,android.os.CancellationSignal)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/service/personalcontext/hint/PublishedContextHint.java:
+    Could not resolve a class called 'ContextInsight' in 'class android.service.personalcontext.hint.PublishedContextHint'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/service/restrictions/RestrictionsReceiver.java:
+    Could not resolve a class called 'ComponentName' in 'class android.service.restrictions.RestrictionsReceiver'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/service/rotationresolver/RotationResolutionRequest.java:
+    Could not resolve a class called 'ICancellationSignal' in 'class android.service.rotationresolver.RotationResolutionRequest'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/service/trust/TrustAgentService.java:
+    Could not resolve a class called 'SystemClock' in 'method android.service.trust.TrustAgentService.grantTrust(CharSequence,long,int,java.util.function.Consumer<android.service.trust.GrantTrustResult>)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/service/voice/VisualQueryDetectionService.java:
+    Could not resolve a class called 'Executor' in 'class android.service.voice.VisualQueryDetectionService'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/service/wallpapereffectsgeneration/WallpaperEffectsGenerationService.java:
+    Could not resolve a class called 'android.permission' as could not find a class called 'permission' in 'package android'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/text/style/BackgroundColorSpan.java:
+    Could not resolve a class called 'Resources.Theme' as could not find a package or class called 'Resources' in 'constructor android.text.style.BackgroundColorSpan(int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/text/style/BulletSpan.java:
+    Could not resolve a class called 'Resources.Theme' as could not find a package or class called 'Resources' in 'constructor android.text.style.BulletSpan(int,int,int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/text/style/ForegroundColorSpan.java:
+    Could not resolve a class called 'Resources.Theme' as could not find a package or class called 'Resources' in 'constructor android.text.style.ForegroundColorSpan(int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/text/util/Linkify.java:
+    Could not resolve a class called 'TextLinks.Request' as could not find a package or class called 'TextLinks' in 'field android.text.util.Linkify.ALL'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/view/View.java:
+    Could not resolve a class called 'androidx.core.view.ViewCompat' as could not find a package or class called 'core' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/view/accessibility/AccessibilityNodeInfo.java:
+    Could not resolve a class called 'AccessibilityViewCommand' in 'class android.view.accessibility.AccessibilityNodeInfo.AccessibilityAction'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/webkit/SslErrorHandler.java:
+    Could not resolve a class called 'SslError' in 'method android.webkit.SslErrorHandler.cancel()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/widget/TextView.java:
+    Could not resolve a class called 'androidx.core.content.ContextCompat' as could not find a package or class called 'core' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/window/TaskFpsCallback.java:
+    Could not resolve a class called 'WindowManager' in 'class android.window.TaskFpsCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/core/java/android/window/TrustedPresentationThresholds.java:
+    Could not resolve a class called 'Consumer' in 'class android.window.TrustedPresentationThresholds'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/graphics/java/android/graphics/text/TextRunShaper.java:
+    Could not resolve a class called 'TextShaper.GlyphsConsumer' as could not find a package or class called 'TextShaper' in 'class android.graphics.text.TextRunShaper'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/identity/java/android/security/identity/IdentityCredentialStore.java:
+    Could not resolve a class called 'android.content.pm' as could not find a class called 'pm' in 'package android.content'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/AudioManager.java:
+    Could not resolve a class called 'AudioVolumeCallback' in 'class android.media.AudioManager.VolumeGroupCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/AudioPlaybackCaptureConfiguration.java:
+    Could not resolve a class called 'Intent' in 'class android.media.AudioPlaybackCaptureConfiguration'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/VolumeShaper.java:
+    Could not resolve a class called 'VolumeShaper.Builder' as could not find a class called 'Builder' in 'class android.media.VolumeShaper'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/audiofx/AudioEffect.java:
+    Could not resolve a class called 'Intent' in 'field android.media.audiofx.AudioEffect.ACTION_DISPLAY_AUDIO_EFFECT_CONTROL_PANEL'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/audiopolicy/AudioPolicy.java:
+    Could not resolve a class called 'AudioPolicyCallback' in 'class android.media.audiopolicy.AudioPolicy.AudioPolicyVolumeCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/audiopolicy/AudioProductStrategy.java:
+    Could not resolve a class called 'AudioManager' in 'method android.media.audiopolicy.AudioProductStrategy.getVolumeGroupIdForAudioAttributes(android.media.AudioAttributes,int,boolean)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/soundtrigger/SoundTriggerDetector.java:
+    Could not resolve a class called 'AlwaysOnHotwordDetector' in 'method android.media.soundtrigger.SoundTriggerDetector.EventPayload.getTriggerAudio()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/tv/TvContract.java:
+    Could not resolve a class called 'Genres' in 'field android.media.tv.TvContract.RecordedPrograms.COLUMN_BROADCAST_GENRE'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/tv/tuner/Tuner.java:
+    Could not resolve a class called 'TsRecordEvent' in 'field android.media.tv.tuner.Tuner.INVALID_FIRST_MACROBLOCK_IN_SLICE'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/tv/tuner/filter/IpCidChangeEvent.java:
+    Could not resolve a class called 'TunerVersionChecker' in 'method android.media.tv.tuner.filter.IpCidChangeEvent.getIpCid()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/media/java/android/media/tv/tuner/filter/ScramblingStatusEvent.java:
+    Could not resolve a class called 'TunerVersionChecker' in 'method android.media.tv.tuner.filter.ScramblingStatusEvent.getScramblingStatus()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/NetworkScan.java:
+    Could not resolve a class called 'NetworkScanCallback' in 'class android.telephony.NetworkScan'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/SmsMessage.java:
+    Could not resolve a class called 'PendingIntent' in 'field android.telephony.SmsMessage.FORMAT_3GPP2'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/TelephonyManager.java:
+    Could not resolve a class called 'CarrierBandwidth' in 'field android.telephony.TelephonyManager.CAPABILITY_SECONDARY_LINK_BANDWIDTH_VISIBLE'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/ThermalMitigationRequest.java:
+    Could not resolve a class called 'ThermalMitigationResult' in 'field android.telephony.ThermalMitigationRequest.THERMAL_MITIGATION_ACTION_RADIO_OFF'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/data/DataService.java:
+    Could not resolve a class called 'SubscriptionManager' in 'method android.telephony.data.DataService.DataServiceProvider.notifyImsDataNetwork(int,int,int,int,java.util.concurrent.Executor,java.util.function.Consumer<java.lang.Integer>)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/euicc/EuiccManager.java:
+    Could not resolve a class called 'android.permission' as could not find a class called 'permission' in 'package android'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/ims/ImsCallProfile.java:
+    Could not resolve a class called 'com.android.internal.telephony.imsphone.ImsPhoneConnection' as could not find a package or class called 'imsphone' in 'package com.android.internal.telephony'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/ims/ImsCallSessionListener.java:
+    Could not resolve a class called 'com.android.internal.telephony.Phone' as could not find a class called 'Phone' in 'package com.android.internal.telephony'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/ims/RcsUceAdapter.java:
+    Could not resolve a class called 'subid' in 'method android.telephony.ims.RcsUceAdapter.addOnPublishStateChangedListener(java.util.concurrent.Executor,android.telephony.ims.RcsUceAdapter.OnPublishStateChangedListener)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/ims/SipDelegateManager.java:
+    Could not resolve a class called 'CarrierConfigManager.Ims' as could not find a package or class called 'CarrierConfigManager' in 'method android.telephony.ims.SipDelegateManager.isSupported()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/telephony/java/android/telephony/mbms/vendor/MbmsGroupCallServiceBase.java:
+    Could not resolve a class called 'MbmsErrors.InitializationErrtrors' as could not find a class called 'InitializationErrtrors' in 'class android.telephony.mbms.MbmsErrors'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/frameworks/base/wifi/java/src/android/net/wifi/nl80211/WifiNl80211Manager.java:
+    Could not resolve a class called 'com.android.server.wifi.SupplicantStaIfaceHal' as could not find a package or class called 'wifi' in 'package com.android.server'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/out/srcjars/android/Manifest.java:
+    Could not resolve a class called 'Intent' in 'field android.Manifest.permission.REVIEW_ACCESSIBILITY_SERVICES'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/out/srcjars/android/R.java:
+    Could not resolve a class called 'Activity' in 'field android.R.attr.usesPermissionFlags'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/out/srcjars/android/view/SurfaceControl.java:
+    Could not resolve a class called 'MediaQualityManager' in 'method android.view.SurfaceControl.Transaction.setContentPriority(android.view.SurfaceControl,int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/1073a982314abb75e649a17771da5e1ec82dbc89/out/srcjars/android/view/WindowManager.java:
+    Could not resolve a class called 'androidx.window.extensions.layout.WindowLayoutInfo' as could not find a package or class called 'window' in 'package androidx'
+
+
+UserHandle: android.telecom.TelecomManager#isInSelfManagedCall(String, android.os.UserHandle):
+    When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added

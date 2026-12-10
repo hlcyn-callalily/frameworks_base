@@ -16,7 +16,7 @@
 
 package android.adb;
 
-import android.adbroot.IAdbRootService;
+import android.adbroot.IADBRootService;
 import android.os.IBinder;
 import android.os.RemoteException;
 import android.os.ServiceManager;
@@ -30,7 +30,7 @@ public class AdbRootService {
 
     private static final String ADB_ROOT_SERVICE = "adbroot_service";
 
-    private IAdbRootService mService;
+    private IADBRootService mService;
 
     private final IBinder.DeathRecipient mDeathRecipient = new IBinder.DeathRecipient() {
         @Override
@@ -42,7 +42,7 @@ public class AdbRootService {
         }
     };
 
-    private synchronized IAdbRootService getService()
+    private synchronized IADBRootService getService()
             throws RemoteException {
         if (mService != null) {
             return mService;
@@ -51,7 +51,7 @@ public class AdbRootService {
         final IBinder service = ServiceManager.getService(ADB_ROOT_SERVICE);
         if (service != null) {
             service.linkToDeath(mDeathRecipient, 0);
-            mService = IAdbRootService.Stub.asInterface(service);
+            mService = IADBRootService.Stub.asInterface(service);
             return mService;
         }
 
@@ -64,7 +64,7 @@ public class AdbRootService {
      */
     public boolean isSupported() {
         try {
-            final IAdbRootService svc = getService();
+            final IADBRootService svc = getService();
             if (svc != null) {
                 return svc.isSupported();
             }
@@ -79,7 +79,7 @@ public class AdbRootService {
      */
     public void setEnabled(boolean enable) {
         try {
-            final IAdbRootService svc = getService();
+            final IADBRootService svc = getService();
             if (svc != null) {
                 svc.setEnabled(enable);
             }
@@ -93,7 +93,7 @@ public class AdbRootService {
      */
     public boolean getEnabled() {
         try {
-            final IAdbRootService svc = getService();
+            final IADBRootService svc = getService();
             if (svc != null) {
                 return svc.getEnabled();
             }

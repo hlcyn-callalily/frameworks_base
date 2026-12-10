@@ -35,7 +35,7 @@ constructor(
         }
 
     private fun updateMediaInfo(metadata: MediaMetadata?, state: Int) {
-        if (!NotificationMediaManager.isPlayingState(state)) {
+        if (state == android.media.session.PlaybackState.STATE_NONE || state == android.media.session.PlaybackState.STATE_STOPPED || state == android.media.session.PlaybackState.STATE_PAUSED || state == android.media.session.PlaybackState.STATE_ERROR) {
             title = null
             artist = null
             smartspaceController.setMediaTarget(null)

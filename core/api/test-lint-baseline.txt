@@ -3,6 +3,10 @@ ActionValue: android.app.Notification.ProjectedExtender#EXTRA_PROJECTED_EXTENDER
     Inconsistent extra value; expected `android.app.extra.PROJECTED_EXTENDER`, was `android.extender.projected`
 
 
+ArrayReturn: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onSubscriptionPlansChanged(int, android.telephony.SubscriptionPlan[]) parameter #1:
+    Method parameter should be Collection<android.telephony.SubscriptionPlan> (or subclass) instead of raw array; was `android.telephony.SubscriptionPlan[]`
+
+
 BannedThrow: android.os.vibrator.persistence.VibrationXmlSerializer#serialize(android.os.VibrationEffect, java.io.Writer):
     Methods must not throw unchecked exceptions
 
@@ -545,6 +549,10 @@ MissingNullability: android.app.AppDetailsActivity#onCreate(android.os.Bundle) p
     Missing nullability on parameter `savedInstanceState` in method `onCreate`
 MissingNullability: android.hardware.camera2.CameraManager#getRotationOverride(android.content.Context, android.content.pm.PackageManager, String):
     Missing nullability on method `getRotationOverride` return
+MissingNullability: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onAllowedTransportsChanged(int[], long[]) parameter #0:
+    Missing nullability on parameter `uids` in method `onAllowedTransportsChanged`
+MissingNullability: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onAllowedTransportsChanged(int[], long[]) parameter #1:
+    Missing nullability on parameter `allowedTransports` in method `onAllowedTransportsChanged`
 MissingNullability: android.view.contentcapture.ViewNode.ViewStructureImpl#setHintIdEntry(String) parameter #0:
     Missing nullability on parameter `entryName` in method `setHintIdEntry`
 MissingNullability: android.widget.ImageView#isDefaultFocusHighlightNeeded(android.graphics.drawable.Drawable, android.graphics.drawable.Drawable) parameter #0:
@@ -569,6 +577,10 @@ ProtectedMember: android.app.AppDetailsActivity#onCreate(android.os.Bundle):
     Protected methods not allowed; must be public: method android.app.AppDetailsActivity.onCreate(android.os.Bundle)}
 ProtectedMember: android.view.ViewGroup#resetResolvedDrawables():
     Protected methods not allowed; must be public: method android.view.ViewGroup.resetResolvedDrawables()}
+
+
+RawAidl: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy:
+    Raw AIDL interfaces must not be exposed: AllowedTransportsCallbackProxy extends Binder
 
 
 RequiresPermission: android.accounts.AccountManager#addAccount(String, String, String[], android.os.Bundle, android.app.Activity, android.accounts.AccountManagerCallback<android.os.Bundle>, android.os.Handler):
@@ -1899,6 +1911,10 @@ RequiresPermission: android.window.WindowOrganizer#applyTransaction(android.wind
     Method 'applyTransaction' documentation mentions permissions already declared by @RequiresPermission
 
 
+RethrowRemoteException: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onTransact(int, android.os.Parcel, android.os.Parcel, int):
+    Methods calling system APIs should rethrow `RemoteException` as `RuntimeException` (but do not list it in the throws clause)
+
+
 SamShouldBeLast: android.animation.ValueAnimator#ofObject(android.animation.TypeEvaluator, java.lang.Object...):
     SAM-compatible parameters (such as parameter 1, "evaluator", in android.animation.ValueAnimator.ofObject) should be last to improve Kotlin interoperability; see https://kotlinlang.org/docs/reference/java-interop.html#sam-conversions
 SamShouldBeLast: android.app.Activity#convertToTranslucent(android.app.Activity.TranslucentConversionListener, android.app.ActivityOptions):
@@ -2331,6 +2347,36 @@ UnflaggedApi: android.media.soundtrigger.SoundTriggerManager#loadSoundModel(andr
     New API must be flagged with @FlaggedApi: method android.media.soundtrigger.SoundTriggerManager.loadSoundModel(android.hardware.soundtrigger.SoundTrigger.SoundModel)
 UnflaggedApi: android.media.soundtrigger.SoundTriggerManager.Model#getSoundModel():
     New API must be flagged with @FlaggedApi: method android.media.soundtrigger.SoundTriggerManager.Model.getSoundModel()
+UnflaggedApi: android.net.NetworkPolicyManager#POLICY_REJECT_ALL:
+    New API must be flagged with @FlaggedApi: field android.net.NetworkPolicyManager.POLICY_REJECT_ALL
+UnflaggedApi: android.net.NetworkPolicyManager#POLICY_REJECT_CELLULAR:
+    New API must be flagged with @FlaggedApi: field android.net.NetworkPolicyManager.POLICY_REJECT_CELLULAR
+UnflaggedApi: android.net.NetworkPolicyManager#POLICY_REJECT_VPN:
+    New API must be flagged with @FlaggedApi: field android.net.NetworkPolicyManager.POLICY_REJECT_VPN
+UnflaggedApi: android.net.NetworkPolicyManager#POLICY_REJECT_WIFI:
+    New API must be flagged with @FlaggedApi: field android.net.NetworkPolicyManager.POLICY_REJECT_WIFI
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy:
+    New API must be flagged with @FlaggedApi: class android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#asBinder():
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.asBinder()
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onAllowedTransportsChanged(int[], long[]):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onAllowedTransportsChanged(int[],long[])
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onBlockedReasonChanged(int, int, int):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onBlockedReasonChanged(int,int,int)
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onMeteredIfacesChanged(String[]):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onMeteredIfacesChanged(String[])
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onRestrictBackgroundChanged(boolean):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onRestrictBackgroundChanged(boolean)
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onSubscriptionOverride(int, int, int, int[]):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onSubscriptionOverride(int,int,int,int[])
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onSubscriptionPlansChanged(int, android.telephony.SubscriptionPlan[]):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onSubscriptionPlansChanged(int,android.telephony.SubscriptionPlan[])
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onTransact(int, android.os.Parcel, android.os.Parcel, int):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onTransact(int,android.os.Parcel,android.os.Parcel,int)
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onUidPoliciesChanged(int, int):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onUidPoliciesChanged(int,int)
+UnflaggedApi: android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy#onUidRulesChanged(int, int):
+    New API must be flagged with @FlaggedApi: method android.net.NetworkPolicyManager.AllowedTransportsCallbackProxy.onUidRulesChanged(int,int)
 UnflaggedApi: android.os.BatteryManager#BATTERY_PLUGGED_ANY:
     New API must be flagged with @FlaggedApi: field android.os.BatteryManager.BATTERY_PLUGGED_ANY
 UnflaggedApi: android.os.BugreportParams#BUGREPORT_MODE_MAX_VALUE:
@@ -2473,6 +2519,175 @@ UnflaggedApi: android.window.WindowInfosListenerForTest.WindowInfo#isVisible:
     New API must be flagged with @FlaggedApi: field android.window.WindowInfosListenerForTest.WindowInfo.isVisible
 UnflaggedApi: android.window.WindowInfosListenerForTest.WindowInfo#transform:
     New API must be flagged with @FlaggedApi: field android.window.WindowInfosListenerForTest.WindowInfo.transform
+
+
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/accessibilityservice/TouchInteractionController.java:
+    Could not resolve a class called 'AccessibilityNodeInfo.AccessibilityAction' as could not find a package or class called 'AccessibilityNodeInfo' in 'method android.accessibilityservice.TouchInteractionController.performClick()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/Activity.java:
+    Could not resolve a class called 'androidx.fragment.app.Fragment' as could not find a package or class called 'fragment' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/BackgroundInstallControlManager.java:
+    Could not resolve a class called 'PackageInfoFlags' in 'method android.app.BackgroundInstallControlManager.getBackgroundInstalledPackages(long)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/BroadcastOptions.java:
+    Could not resolve a class called 'Context' in 'method android.app.BroadcastOptions.setRequireNoneOfPermissions(String[])'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/Fragment.java:
+    Could not resolve a class called 'androidx.fragment.app.Fragment' as could not find a package or class called 'fragment' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/FragmentManagerNonConfig.java:
+    Could not resolve a class called 'Parcelable' in 'class android.app.FragmentManagerNonConfig'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/HandoffActivityData.java:
+    Could not resolve a class called 'Intent' in 'method android.app.HandoffActivityData.getExtras()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/HandoffActivityParams.java:
+    Could not resolve a class called 'URL' in 'method android.app.HandoffActivityParams.Builder.setAllowHandoffWithoutPackageInstalled(boolean)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/UiModeManager.java:
+    Could not resolve a class called 'androidx.appcompat.app.AppCompatDelegate' as could not find a package or class called 'appcompat' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/VrManager.java:
+    Could not resolve a class called 'DisplayManager' in 'method android.app.VrManager.getVr2dDisplayId()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/backup/BackupDataInput.java:
+    Could not resolve a class called 'ParcelFileDescriptor' in 'class android.app.backup.BackupDataInput'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/backup/BackupManager.java:
+    Could not resolve a class called 'ParcelFileDescriptor' in 'method android.app.backup.BackupManager.scheduleDelayedRestore(android.app.backup.DelayedRestoreRequest)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/personalcontext/hint/AutofillInlineRequestHint.java:
+    Could not resolve a class called 'AugmentedAutofillService' in 'class android.app.personalcontext.hint.AutofillInlineRequestHint'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/personalcontext/hint/InsightReferenceHint.java:
+    Could not resolve a class called 'ActionableInsight' in 'class android.app.personalcontext.hint.InsightReferenceHint'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/app/slice/SliceMetrics.java:
+    Could not resolve a class called 'androidx.slice.widget.EventInfo' as could not find a package or class called 'slice' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/companion/datatransfer/continuity/RemoteTask.java:
+    Could not resolve a class called 'ActivityTaskManager.RunningTaskInfo' as could not find a package or class called 'ActivityTaskManager' in 'method android.companion.datatransfer.continuity.RemoteTask.getIcon()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/content/pm/InstantAppResolveInfo.java:
+    Could not resolve a class called 'InstantAppResolverService.InstantAppResolutionCallback' as could not find a package or class called 'InstantAppResolverService' in 'class android.content.pm.InstantAppResolveInfo'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/content/pm/PackageInstaller.java:
+    Could not resolve a class called 'RollbackManagerServiceImpl' in 'method android.content.pm.PackageInstaller.SessionParams.setRollbackLifetimeMillis(long)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/content/pm/ShortcutManager.java:
+    Could not resolve a class called 'ShortcutInfoCompat' in 'method android.content.pm.ShortcutManager.requestPinShortcut(android.content.pm.ShortcutInfo,android.content.IntentSender)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/content/pm/UserInfo.java:
+    Could not resolve a class called 'com.android.server.pm.UserTypeDetails' as could not find a class called 'UserTypeDetails' in 'package com.android.server.pm'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/credentials/selection/ProviderPendingIntentResponse.java:
+    Could not resolve a class called 'ResultHelper' in 'constructor android.credentials.selection.ProviderPendingIntentResponse(int,android.content.Intent)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/hardware/biometrics/BiometricTestSession.java:
+    Could not resolve a class called 'FingerprintManager.AuthenticationCallback' as could not find a package or class called 'FingerprintManager' in 'method android.hardware.biometrics.BiometricTestSession.notifyError(int,int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/hardware/camera2/CameraConstrainedHighSpeedCaptureSession.java:
+    Could not resolve a class called 'SessionConfiguration' in 'class android.hardware.camera2.CameraConstrainedHighSpeedCaptureSession'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/hardware/contexthub/DataFlowSink.java:
+    Could not resolve a class called 'DataFlowCallback.SinkEventData' as could not find a class called 'SinkEventData' in 'class android.hardware.contexthub.DataFlowCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/hardware/hdmi/HdmiClient.java:
+    Could not resolve a class called 'HdmiControlShellCommand' in 'method android.hardware.hdmi.HdmiClient.OnDeviceSelectedListener.onDeviceSelected(int,int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/hardware/usb/UsbManager.java:
+    Could not resolve a class called 'GadgetFunction' in 'field android.hardware.usb.UsbManager.FUNCTION_UVC'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/net/util/SocketUtils.java:
+    Could not resolve a class called 'IoBridge' in 'method android.net.util.SocketUtils.closeSocket(java.io.FileDescriptor)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/os/IpcDataCache.java:
+    Could not resolve a class called 'PropertyInvalidatedCacheTest' in 'class android.os.IpcDataCache'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/os/Parcel.java:
+    Could not resolve a class called 'T' in 'class android.os.Parcel'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/os/UserManager.java:
+    Could not resolve a class called 'OemLockManager' in 'field android.os.UserManager.DISALLOW_OEM_UNLOCK'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/provider/CallLog.java:
+    Could not resolve a class called 'com.android.server.telecom.Call' as could not find a class called 'Call' in 'package com.android.server.telecom'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/provider/ContactsContract.java:
+    Could not resolve a class called 'ClipData' in 'field android.provider.ContactsContract.Intents.ACTION_VOICE_SEND_MESSAGE_TO_CONTACTS'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/provider/DocumentsProvider.java:
+    Could not resolve a class called 'OnCloseListener' in 'method android.provider.DocumentsProvider.openDocument(String,String,android.os.CancellationSignal)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/service/personalcontext/hint/PublishedContextHint.java:
+    Could not resolve a class called 'ContextInsight' in 'class android.service.personalcontext.hint.PublishedContextHint'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/service/restrictions/RestrictionsReceiver.java:
+    Could not resolve a class called 'ComponentName' in 'class android.service.restrictions.RestrictionsReceiver'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/service/rotationresolver/RotationResolutionRequest.java:
+    Could not resolve a class called 'ICancellationSignal' in 'class android.service.rotationresolver.RotationResolutionRequest'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/service/trust/TrustAgentService.java:
+    Could not resolve a class called 'SystemClock' in 'method android.service.trust.TrustAgentService.grantTrust(CharSequence,long,int,java.util.function.Consumer<android.service.trust.GrantTrustResult>)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/service/voice/VisualQueryDetectionService.java:
+    Could not resolve a class called 'Executor' in 'class android.service.voice.VisualQueryDetectionService'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/service/wallpapereffectsgeneration/WallpaperEffectsGenerationService.java:
+    Could not resolve a class called 'android.permission' as could not find a class called 'permission' in 'package android'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/text/style/BackgroundColorSpan.java:
+    Could not resolve a class called 'Resources.Theme' as could not find a package or class called 'Resources' in 'constructor android.text.style.BackgroundColorSpan(int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/text/style/BulletSpan.java:
+    Could not resolve a class called 'Resources.Theme' as could not find a package or class called 'Resources' in 'constructor android.text.style.BulletSpan(int,int,int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/text/style/ForegroundColorSpan.java:
+    Could not resolve a class called 'Resources.Theme' as could not find a package or class called 'Resources' in 'constructor android.text.style.ForegroundColorSpan(int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/text/util/Linkify.java:
+    Could not resolve a class called 'TextLinks.Request' as could not find a package or class called 'TextLinks' in 'field android.text.util.Linkify.ALL'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/view/Display.java:
+    Could not resolve a class called 'com.android.service.display.DisplayDevice' as could not find a package or class called 'display' in 'package com.android.service'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/view/View.java:
+    Could not resolve a class called 'androidx.core.view.ViewCompat' as could not find a package or class called 'core' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/view/accessibility/AccessibilityNodeInfo.java:
+    Could not resolve a class called 'AccessibilityViewCommand' in 'class android.view.accessibility.AccessibilityNodeInfo.AccessibilityAction'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/webkit/SslErrorHandler.java:
+    Could not resolve a class called 'SslError' in 'method android.webkit.SslErrorHandler.cancel()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/widget/TextView.java:
+    Could not resolve a class called 'androidx.core.content.ContextCompat' as could not find a package or class called 'core' in 'package androidx'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/window/TaskFpsCallback.java:
+    Could not resolve a class called 'WindowManager' in 'class android.window.TaskFpsCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/window/TaskFragmentInfo.java:
+    Could not resolve a class called 'com.android.server.wm.WindowOrganizerController' as could not find a class called 'WindowOrganizerController' in 'package com.android.server.wm'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/window/TaskFragmentOrganizer.java:
+    Could not resolve a class called 'com.android.server.wm.WindowOrganizerController' as could not find a class called 'WindowOrganizerController' in 'package com.android.server.wm'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/window/TaskOrganizer.java:
+    Could not resolve a class called 'com.android.wm.shell.ShellTaskOrganizer' as could not find a package or class called 'wm' in 'package com.android'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/window/TrustedPresentationThresholds.java:
+    Could not resolve a class called 'Consumer' in 'class android.window.TrustedPresentationThresholds'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/core/java/android/window/WindowContainerTransaction.java:
+    Could not resolve a class called 'com.android.server.wm.TaskFragmentOrganizerController' as could not find a class called 'TaskFragmentOrganizerController' in 'package com.android.server.wm'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/graphics/java/android/graphics/text/TextRunShaper.java:
+    Could not resolve a class called 'TextShaper.GlyphsConsumer' as could not find a package or class called 'TextShaper' in 'class android.graphics.text.TextRunShaper'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/identity/java/android/security/identity/IdentityCredentialStore.java:
+    Could not resolve a class called 'android.content.pm' as could not find a class called 'pm' in 'package android.content'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/AudioManager.java:
+    Could not resolve a class called 'AudioVolumeCallback' in 'class android.media.AudioManager.VolumeGroupCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/AudioPlaybackCaptureConfiguration.java:
+    Could not resolve a class called 'Intent' in 'class android.media.AudioPlaybackCaptureConfiguration'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/VolumeShaper.java:
+    Could not resolve a class called 'VolumeShaper.Builder' as could not find a class called 'Builder' in 'class android.media.VolumeShaper'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/audiofx/AudioEffect.java:
+    Could not resolve a class called 'Intent' in 'field android.media.audiofx.AudioEffect.ACTION_DISPLAY_AUDIO_EFFECT_CONTROL_PANEL'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/audiopolicy/AudioPolicy.java:
+    Could not resolve a class called 'AudioPolicyCallback' in 'class android.media.audiopolicy.AudioPolicy.AudioPolicyVolumeCallback'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/audiopolicy/AudioProductStrategy.java:
+    Could not resolve a class called 'AudioManager' in 'method android.media.audiopolicy.AudioProductStrategy.getVolumeGroupIdForAudioAttributes(android.media.AudioAttributes,int,boolean)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/soundtrigger/SoundTriggerDetector.java:
+    Could not resolve a class called 'AlwaysOnHotwordDetector' in 'method android.media.soundtrigger.SoundTriggerDetector.EventPayload.getTriggerAudio()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/tv/TvContract.java:
+    Could not resolve a class called 'Genres' in 'field android.media.tv.TvContract.RecordedPrograms.COLUMN_BROADCAST_GENRE'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/tv/tuner/Tuner.java:
+    Could not resolve a class called 'TsRecordEvent' in 'field android.media.tv.tuner.Tuner.INVALID_FIRST_MACROBLOCK_IN_SLICE'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/tv/tuner/filter/IpCidChangeEvent.java:
+    Could not resolve a class called 'TunerVersionChecker' in 'method android.media.tv.tuner.filter.IpCidChangeEvent.getIpCid()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/media/java/android/media/tv/tuner/filter/ScramblingStatusEvent.java:
+    Could not resolve a class called 'TunerVersionChecker' in 'method android.media.tv.tuner.filter.ScramblingStatusEvent.getScramblingStatus()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/NetworkScan.java:
+    Could not resolve a class called 'NetworkScanCallback' in 'class android.telephony.NetworkScan'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/SmsMessage.java:
+    Could not resolve a class called 'PendingIntent' in 'field android.telephony.SmsMessage.FORMAT_3GPP2'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/TelephonyManager.java:
+    Could not resolve a class called 'CarrierBandwidth' in 'field android.telephony.TelephonyManager.CAPABILITY_SECONDARY_LINK_BANDWIDTH_VISIBLE'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/ThermalMitigationRequest.java:
+    Could not resolve a class called 'ThermalMitigationResult' in 'field android.telephony.ThermalMitigationRequest.THERMAL_MITIGATION_ACTION_RADIO_OFF'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/data/DataService.java:
+    Could not resolve a class called 'SubscriptionManager' in 'method android.telephony.data.DataService.DataServiceProvider.notifyImsDataNetwork(int,int,int,int,java.util.concurrent.Executor,java.util.function.Consumer<java.lang.Integer>)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/euicc/EuiccManager.java:
+    Could not resolve a class called 'android.permission' as could not find a class called 'permission' in 'package android'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/ims/ImsCallProfile.java:
+    Could not resolve a class called 'com.android.internal.telephony.imsphone.ImsPhoneConnection' as could not find a package or class called 'imsphone' in 'package com.android.internal.telephony'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/ims/ImsCallSessionListener.java:
+    Could not resolve a class called 'com.android.internal.telephony.Phone' as could not find a class called 'Phone' in 'package com.android.internal.telephony'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/ims/RcsUceAdapter.java:
+    Could not resolve a class called 'subid' in 'method android.telephony.ims.RcsUceAdapter.addOnPublishStateChangedListener(java.util.concurrent.Executor,android.telephony.ims.RcsUceAdapter.OnPublishStateChangedListener)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/ims/SipDelegateManager.java:
+    Could not resolve a class called 'CarrierConfigManager.Ims' as could not find a package or class called 'CarrierConfigManager' in 'method android.telephony.ims.SipDelegateManager.isSupported()'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/telephony/java/android/telephony/mbms/vendor/MbmsGroupCallServiceBase.java:
+    Could not resolve a class called 'MbmsErrors.InitializationErrtrors' as could not find a class called 'InitializationErrtrors' in 'class android.telephony.mbms.MbmsErrors'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/frameworks/base/wifi/java/src/android/net/wifi/nl80211/WifiNl80211Manager.java:
+    Could not resolve a class called 'com.android.server.wifi.SupplicantStaIfaceHal' as could not find a package or class called 'wifi' in 'package com.android.server'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/out/srcjars/android/Manifest.java:
+    Could not resolve a class called 'Intent' in 'field android.Manifest.permission.REVIEW_ACCESSIBILITY_SERVICES'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/out/srcjars/android/R.java:
+    Could not resolve a class called 'Activity' in 'field android.R.attr.usesPermissionFlags'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/out/srcjars/android/view/SurfaceControl.java:
+    Could not resolve a class called 'MediaQualityManager' in 'method android.view.SurfaceControl.Transaction.setContentPriority(android.view.SurfaceControl,int)'
+UnresolvedLink: /home/buxx/roms/qpr2/out/soong/.temp/sbox/256b1fb53f335374d973369fc30e65ea1884a4b2/out/srcjars/android/view/WindowManager.java:
+    Could not resolve a class called 'androidx.window.extensions.layout.WindowLayoutInfo' as could not find a package or class called 'window' in 'package androidx'
+
 
 UserHandle: android.telephony.SmsManager#getSmsOtpTrustedPackages(android.content.Context, android.os.UserHandle):
     When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added

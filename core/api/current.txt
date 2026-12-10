@@ -4093,6 +4093,17 @@ package android.accounts {
 
 }
 
+package android.adb {
+
+  public class AdbRootService {
+    ctor public AdbRootService();
+    method public boolean getEnabled();
+    method public boolean isSupported();
+    method public void setEnabled(boolean);
+  }
+
+}
+
 package android.agenticon {
 
   @FlaggedApi("android.app.status_bar_agent_icon") public final class AgentTaskEvent implements android.os.Parcelable {
@@ -6070,8 +6081,10 @@ package android.app {
     method public static Long getRecommendedMaxBytesOverMobile(android.content.Context);
     method public android.net.Uri getUriForDownloadedFile(long);
     method public android.os.ParcelFileDescriptor openDownloadedFile(long) throws java.io.FileNotFoundException;
+    method public int pauseDownload(long);
     method public android.database.Cursor query(android.app.DownloadManager.Query);
     method public int remove(long...);
+    method public int resumeDownload(long);
     field public static final String ACTION_DOWNLOAD_COMPLETE = "android.intent.action.DOWNLOAD_COMPLETE";
     field public static final String ACTION_NOTIFICATION_CLICKED = "android.intent.action.DOWNLOAD_NOTIFICATION_CLICKED";
     field public static final String ACTION_VIEW_DOWNLOADS = "android.intent.action.VIEW_DOWNLOADS";
@@ -6100,6 +6113,7 @@ package android.app {
     field public static final String EXTRA_DOWNLOAD_ID = "extra_download_id";
     field public static final String EXTRA_NOTIFICATION_CLICK_DOWNLOAD_IDS = "extra_click_download_ids";
     field public static final String INTENT_EXTRAS_SORT_BY_SIZE = "android.app.DownloadManager.extra_sortBySize";
+    field public static final int PAUSED_MANUAL = 5; // 0x5
     field public static final int PAUSED_QUEUED_FOR_WIFI = 3; // 0x3
     field public static final int PAUSED_UNKNOWN = 4; // 0x4
     field public static final int PAUSED_WAITING_FOR_NETWORK = 2; // 0x2
@@ -8243,6 +8257,7 @@ package android.app {
     method @FlaggedApi("android.app.status_bar_agent_icon") public void setAgentTask(@Nullable android.agenticon.AgentTaskUpdate, @NonNull java.util.concurrent.Executor, @NonNull android.os.OutcomeReceiver<android.agenticon.AgentTaskOutcome, Throwable>);
     method @RequiresPermission(anyOf={android.Manifest.permission.SHOW_POWER_MENU, android.Manifest.permission.SHOW_POWER_MENU_PRIVILEGED}) public void showPowerMenu(@NonNull java.util.concurrent.Executor, @NonNull android.os.OutcomeReceiver<Integer, Throwable>);
     field @FlaggedApi("android.app.status_bar_agent_icon") public static final String ACTION_AGENT_TASK_MAIN = "android.app.action.AGENT_TASK_MAIN";
+    field public static final int CAMERA_LAUNCH_SOURCE_SCREEN_GESTURE = 4; // 0x4
     field public static final int SHOW_POWER_MENU_RESULT_DISABLED = 1; // 0x1
     field public static final int SHOW_POWER_MENU_RESULT_SHOWING = 0; // 0x0
     field public static final int SHOW_POWER_MENU_RESULT_UNKNOWN = -1; // 0xffffffff
@@ -13357,6 +13372,7 @@ package android.content {
     field public static final String ACTION_REBOOT = "android.intent.action.REBOOT";
     field public static final String ACTION_RUN = "android.intent.action.RUN";
     field public static final String ACTION_SAFETY_CENTER = "android.intent.action.SAFETY_CENTER";
+    field public static final String ACTION_SCREEN_CAMERA_GESTURE = "android.intent.action.SCREEN_CAMERA_GESTURE";
     field public static final String ACTION_SCREEN_OFF = "android.intent.action.SCREEN_OFF";
     field public static final String ACTION_SCREEN_ON = "android.intent.action.SCREEN_ON";
     field public static final String ACTION_SEARCH = "android.intent.action.SEARCH";
@@ -20479,6 +20495,7 @@ package android.hardware {
     method @Deprecated public final void setPreviewDisplay(android.view.SurfaceHolder) throws java.io.IOException;
     method @Deprecated public final void setPreviewTexture(android.graphics.SurfaceTexture) throws java.io.IOException;
     method @Deprecated public final void setZoomChangeListener(android.hardware.Camera.OnZoomChangeListener);
+    method @Deprecated public static boolean shouldExposeAuxCamera();
     method @Deprecated public final void startFaceDetection();
     method @Deprecated public final void startPreview();
     method @Deprecated public final void startSmoothZoom(int);
@@ -41492,6 +41509,7 @@ package android.provider {
     field @Deprecated public static final String SHOW_PROCESSES = "show_processes";
     field public static final String STAY_ON_WHILE_PLUGGED_IN = "stay_on_while_plugged_in";
     field public static final String TRANSITION_ANIMATION_SCALE = "transition_animation_scale";
+    field public static final String UIDS_ALLOWED_ON_RESTRICTED_NETWORKS = "uids_allowed_on_restricted_networks";
     field public static final String USB_MASS_STORAGE_ENABLED = "usb_mass_storage_enabled";
     field public static final String USE_GOOGLE_MAIL = "use_google_mail";
     field public static final String WAIT_FOR_DEBUGGER = "wait_for_debugger";
@@ -41549,6 +41567,7 @@ package android.provider {
     field @Deprecated public static final String ALLOW_MOCK_LOCATION = "mock_location";
     field public static final String ANDROID_ID = "android_id";
     field @Deprecated public static final String BACKGROUND_DATA = "background_data";
+    field public static final String BERRY_BLACK_THEME = "berry_black_theme";
     field @Deprecated public static final String BLUETOOTH_ON = "bluetooth_on";
     field public static final android.net.Uri CONTENT_URI;
     field @Deprecated public static final String DATA_ROAMING = "data_roaming";
@@ -41557,6 +41576,7 @@ package android.provider {
     field @Deprecated public static final String DEVICE_PROVISIONED = "device_provisioned";
     field public static final String ENABLED_ACCESSIBILITY_SERVICES = "enabled_accessibility_services";
     field public static final String ENABLED_INPUT_METHODS = "enabled_input_methods";
+    field public static final String FEATURE_TOUCH_HOVERING = "feature_touch_hovering";
     field @Deprecated public static final String HTTP_PROXY = "http_proxy";
     field public static final String INPUT_METHOD_SELECTOR_VISIBILITY = "input_method_selector_visibility";
     field @Deprecated public static final String INSTALL_NON_MARKET_APPS = "install_non_market_apps";
@@ -41638,6 +41658,7 @@ package android.provider {
     field @Deprecated public static final String AIRPLANE_MODE_ON = "airplane_mode_on";
     field @Deprecated public static final String AIRPLANE_MODE_RADIOS = "airplane_mode_radios";
     field public static final String ALARM_ALERT = "alarm_alert";
+    field public static final String ALERT_SLIDER_ORDER = "alert_slider_order";
     field @Deprecated public static final String ALWAYS_FINISH_ACTIVITIES = "always_finish_activities";
     field @Deprecated public static final String ANDROID_ID = "android_id";
     field @Deprecated public static final String ANIMATOR_DURATION_SCALE = "animator_duration_scale";
@@ -41646,6 +41667,11 @@ package android.provider {
     field public static final String BLUETOOTH_DISCOVERABILITY = "bluetooth_discoverability";
     field public static final String BLUETOOTH_DISCOVERABILITY_TIMEOUT = "bluetooth_discoverability_timeout";
     field @Deprecated public static final String BLUETOOTH_ON = "bluetooth_on";
+    field public static final String CHARGING_CONTROL_ENABLED = "charging_control_enabled";
+    field public static final String CHARGING_CONTROL_LIMIT = "charging_control_charging_limit";
+    field public static final String CHARGING_CONTROL_MODE = "charging_control_mode";
+    field public static final String CHARGING_CONTROL_START_TIME = "charging_control_start_time";
+    field public static final String CHARGING_CONTROL_TARGET_TIME = "charging_control_target_time";
     field public static final android.net.Uri CONTENT_URI;
     field @Deprecated public static final String DATA_ROAMING = "data_roaming";
     field @Deprecated public static final String DATE_FORMAT = "date_format";
@@ -41655,13 +41681,28 @@ package android.provider {
     field public static final android.net.Uri DEFAULT_RINGTONE_URI;
     field @Deprecated public static final String DEVICE_PROVISIONED = "device_provisioned";
     field @Deprecated public static final String DIM_SCREEN = "dim_screen";
+    field public static final String DISPLAY_ANTI_FLICKER = "display_anti_flicker";
+    field public static final String DISPLAY_AUTO_CONTRAST = "display_auto_contrast";
+    field public static final String DISPLAY_AUTO_OUTDOOR_MODE = "display_auto_outdoor_mode";
+    field public static final String DISPLAY_CABC = "display_low_power";
+    field public static final String DISPLAY_COLOR_ADJUSTMENT = "display_color_adjustment";
+    field public static final String DISPLAY_COLOR_ENHANCE = "display_color_enhance";
+    field public static final String DISPLAY_PICTURE_ADJUSTMENT = "display_picture_adjustment";
+    field public static final String DISPLAY_READING_MODE = "display_reading_mode";
+    field public static final String DISPLAY_TEMPERATURE_DAY = "display_temperature_day";
+    field public static final String DISPLAY_TEMPERATURE_MODE = "display_temperature_mode";
+    field public static final String DISPLAY_TEMPERATURE_NIGHT = "display_temperature_night";
     field public static final String DTMF_TONE_TYPE_WHEN_DIALING = "dtmf_tone_type";
     field public static final String DTMF_TONE_WHEN_DIALING = "dtmf_tone";
     field public static final String END_BUTTON_BEHAVIOR = "end_button_behavior";
+    field public static final String FAST_CHARGE_MODE = "fast_charge_mode";
     field public static final String FONT_SCALE = "font_scale";
     field @Deprecated public static final String HAPTIC_FEEDBACK_ENABLED = "haptic_feedback_enabled";
+    field public static final String HIGH_TOUCH_POLLING_RATE_ENABLE = "high_touch_polling_rate_enable";
+    field public static final String HIGH_TOUCH_SENSITIVITY_ENABLE = "high_touch_sensitivity_enable";
     field @Deprecated public static final String HTTP_PROXY = "http_proxy";
     field @Deprecated public static final String INSTALL_NON_MARKET_APPS = "install_non_market_apps";
+    field public static final String LIVE_DISPLAY_HINTED = "live_display_hinted";
     field @Deprecated public static final String LOCATION_PROVIDERS_ALLOWED = "location_providers_allowed";
     field @Deprecated public static final String LOCK_PATTERN_ENABLED = "lock_pattern_autolock";
     field @Deprecated public static final String LOCK_PATTERN_TACTILE_FEEDBACK_ENABLED = "lock_pattern_tactile_feedback_enabled";
@@ -41698,6 +41739,7 @@ package android.provider {
     field public static final String TEXT_AUTO_REPLACE = "auto_replace";
     field @Deprecated @FlaggedApi("android.provider.deprecate_legacy_show_password") public static final String TEXT_SHOW_PASSWORD = "show_password";
     field public static final String TIME_12_24 = "time_12_24";
+    field public static final String TOUCHSCREEN_GESTURE_HAPTIC_FEEDBACK = "touchscreen_gesture_haptic_feedback";
     field @Deprecated public static final String TRANSITION_ANIMATION_SCALE = "transition_animation_scale";
     field @Deprecated public static final String USB_MASS_STORAGE_ENABLED = "usb_mass_storage_enabled";
     field public static final String USER_ROTATION = "user_rotation";
@@ -47138,6 +47180,14 @@ package android.telephony {
     field public static final String KEY_MMS_UA_PROF_URL_STRING = "uaProfUrl";
     field public static final String KEY_MMS_USER_AGENT_STRING = "userAgent";
     field public static final String KEY_MONTHLY_DATA_CYCLE_DAY_INT = "monthly_data_cycle_day_int";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_MIN_BANDWIDTH_MODE = "5g_ultra_wideband_icon_min_bandwidth_mode";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_MIN_BANDWIDTH_VALUE = "5g_ultra_wideband_icon_min_bandwidth_value";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_NSA_BAND_ARRAY = "5g_ultra_wideband_icon_nsa_band_array";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_NSA_BAND_MODE = "5g_ultra_wideband_icon_nsa_band_mode";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_REFRESH_TIMER_MAP = "5g_ultra_wideband_icon_refresh_timer_map";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_SA_BAND_ARRAY = "5g_ultra_wideband_icon_sa_band_array";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_SA_BAND_MODE = "5g_ultra_wideband_icon_sa_band_mode";
+    field public static final String KEY_NR_ULTRA_WIDEBAND_ICON_SIB2_VALUE = "5g_ultra_wideband_icon_sib2_value";
     field @FlaggedApi("com.android.internal.telephony.flags.satellite_26q2_apis") public static final String KEY_NTN_5G_NR_SSRSRP_THRESHOLDS_INT_ARRAY = "ntn_5g_nr_ssrsrp_thresholds_int_array";
     field @FlaggedApi("com.android.internal.telephony.flags.satellite_26q2_apis") public static final String KEY_NTN_5G_NR_SSRSRQ_THRESHOLDS_INT_ARRAY = "ntn_5g_nr_ssrsrq_thresholds_int_array";
     field @FlaggedApi("com.android.internal.telephony.flags.satellite_26q2_apis") public static final String KEY_NTN_5G_NR_SSSINR_THRESHOLDS_INT_ARRAY = "ntn_5g_nr_sssinr_thresholds_int_array";
